@@ -3,7 +3,7 @@ module github.com/shiron-dev/dotfiles/scripts/dofy
 go 1.27.5
 
 require (
-	github.com/cweill/gotests v1.10.1
+	github.com/cweill/gotests v1.10.2
 	github.com/fatih/color v1.19.0
 	github.com/google/wire v0.7.0
 	github.com/pkg/errors v0.9.1
