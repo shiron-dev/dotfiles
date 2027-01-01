@@ -10,6 +10,8 @@ github.com/cweill/gotests v1.10.0 h1:G2nu5rZkqghru8b5flDq6XTT0zcEOVnLMosnrmu6Uzk
 github.com/cweill/gotests v1.10.0/go.mod h1:DuqXkw+8a5JL9zMI8VINbUM5nVmNqsbMxMr/C3hCFBo=
 github.com/cweill/gotests v1.10.1 h1:QiM3KE0KhfsmIhs4e0AoHmmvSXITRY47FIbkWkqs7RE=
 github.com/cweill/gotests v1.10.1/go.mod h1:DuqXkw+8a5JL9zMI8VINbUM5nVmNqsbMxMr/C3hCFBo=
+github.com/cweill/gotests v1.10.2 h1:Y1G2UGSmiuW7mIlRyYD9adjDlcoOt9F7AoDuDScZyGA=
+github.com/cweill/gotests v1.10.2/go.mod h1:DuqXkw+8a5JL9zMI8VINbUM5nVmNqsbMxMr/C3hCFBo=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fatih/color v1.18.0 h1:S8gINlzdQ840/4pfAwic/ZE0djQEH3wM94VfqLTZcOM=
